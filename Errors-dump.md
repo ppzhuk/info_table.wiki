@@ -18,3 +18,17 @@ Warning: oci_parse() expects parameter 1 to be resource, boolean given in /var/w
 Warning: oci_execute() expects parameter 1 to be resource, null given in /var/www/html/rt/http/web/dataFetcher/dataFetcher.php on line 10
 
 Warning: oci_fetch_array() expects parameter 1 to be resource, null given in /var/www/html/rt/http/web/dataFetcher/dataFetcher.php on line 12
+
+Свежие ошибки:
+[admin@tabloapp dataFetcher]$ php ./dataFetcher.php
+PHP Warning:  oci_connect(): Invalid character set name: RUSSIAN.AL32UTF8 in /var/www/html/rt/dataFetcher/dataFetcher.php on line 30
+PHP Warning:  oci_connect(): ORA-12504: TNS:listener was not given the SERVICE_NAME in CONNECT_DATA in /var/www/html/rt/dataFetcher/dataFetcher.php on line 30
+PHP Warning:  oci_parse() expects parameter 1 to be resource, boolean given in /var/www/html/rt/dataFetcher/dataFetcher.php on line 32
+PHP Warning:  oci_execute() expects parameter 1 to be resource, null given in /var/www/html/rt/dataFetcher/dataFetcher.php on line 33
+PHP Warning:  oci_fetch_array() expects parameter 1 to be resource, null given in /var/www/html/rt/dataFetcher/dataFetcher.php on line 35
+[admin@tabloapp dataFetcher]$ php ./dataFetcher.php
+PHP Warning:  oci_connect(): Invalid character set name: RUSSIAN.AL32UTF8 in /var/www/html/rt/dataFetcher/dataFetcher.php on line 30
+PHP Warning:  oci_connect(): ORA-12504: TNS:listener was not given the SERVICE_NAME in CONNECT_DATA in /var/www/html/rt/dataFetcher/dataFetcher.php on line 30
+PHP Warning:  oci_parse() expects parameter 1 to be resource, boolean given in /var/www/html/rt/dataFetcher/dataFetcher.php on line 32
+PHP Warning:  oci_execute() expects parameter 1 to be resource, null given in /var/www/html/rt/dataFetcher/dataFetcher.php on line 33
+PHP Warning:  oci_fetch_array() expects parameter 1 to be resource, null given in /var/www/html/rt/dataFetcher/dataFetcher.php on line 35
